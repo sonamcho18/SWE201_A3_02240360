@@ -1,0 +1,51 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "The Hobbit",
+      "authorId": "1",
+      "genre": "Fantasy",
+      "status": "finished",
+      "rating": 5,
+      "notes": "A wonderful adventure. Bilbo's growth is beautifully done.",
+      "createdAt": "2026-05-18T09:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Sapiens",
+      "authorId": "2",
+      "genre": "Non-fiction",
+      "status": "reading",
+      "rating": 4,
+      "notes": "Currently on the Agricultural Revolution chapter.",
+      "createdAt": "2026-05-20T14:30:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "Pride and Prejudice",
+      "authorId": "3",
+      "genre": "Classic",
+      "status": "to-read",
+      "rating": 0,
+      "notes": "",
+      "createdAt": "2026-05-21T18:15:00.000Z"
+    },
+    {
+      "id": "4",
+      "title": "1984",
+      "authorId": "4",
+      "genre": "Dystopian",
+      "status": "finished",
+      "rating": 5,
+      "notes": "Chilling and unforgettable.",
+      "createdAt": "2026-05-22T08:00:00.000Z"
+    }
+  ],
+  "authors": [
+    { "id": "1", "name": "J.R.R. Tolkien" },
+    { "id": "2", "name": "Yuval Noah Harari" },
+    { "id": "3", "name": "Jane Austen" },
+    { "id": "4", "name": "George Orwell" },
+    { "id": "5", "name": "Agatha Christie" }
+  ]
+}
